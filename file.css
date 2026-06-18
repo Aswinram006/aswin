@@ -1,0 +1,20 @@
+:root {
+    /* Base Backgrounds */
+    --bg-color: #030b17; /* Deep Navy Blue */
+    --text-main: #e0f2fe; /* Light Blue-White for readability */
+    --text-muted: #94a3b8; /* Slate gray */
+    
+    /* Dark Blue Theme Accents */
+    --accent-1: #1d4ed8; /* Strong Royal Blue */
+    --accent-2: #0ea5e9; /* Cyan / Bright Blue */
+    --accent-3: #38bdf8; /* Sky Blue */
+    
+    /* Glassmorphism Settings */
+    --glass-bg: rgba(15, 23, 42, 0.6);
+    --glass-border: rgba(56, 189, 248, 0.15);
+    
+    /* Typography */
+    --font-heading: 'Outfit', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
